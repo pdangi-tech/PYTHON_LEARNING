@@ -245,6 +245,7 @@ def main_menu():
         elif choice == "2":
             add_food_items()
 
+
         elif choice == "3":
             view_food_item()
 
